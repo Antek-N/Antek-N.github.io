@@ -10,20 +10,16 @@
   "cvUrl": "/assets/cv.pdf",
   "techStack": [
     "Python",
-    "C++",
-    "TypeScript",
-    "PostgreSQL",
-    "PostGIS",
-    "Pandas",
-    "GeoPandas",
     "PyTorch",
-    "PySide6",
+    "OpenCV",
+    "YOLO",
+    "CLIP",
+    "DINOv2",
+    "PostGIS",
+    "GeoPandas",
     "ArcGIS Pro",
-    "React",
-    "FastAPI",
-    "Poetry",
-    "CI/CD",
-    "Ruff/Mypy/Black",
-    "Pytest"
+    "C++",
+    "Pytest",
+    "CI/CD"
   ]
 }
