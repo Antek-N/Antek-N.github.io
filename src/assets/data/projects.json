@@ -4,9 +4,18 @@
     "name": "UrbanQuality AI",
     "icon": "urbanquality_ai.webp",
     "preview": "urbanquality_ai",
-    "description": "An end-to-end system for quantitative urban assessment, integrating Computer Vision (DINOv2) and GIS. It provides objective analysis of spherical imagery across six psycho-social categories to eliminate planning subjectivity. Features a custom training engine (TrueSkill/Optuna) and a desktop processor for route optimization (CPP) and mass inference. Automates the pipeline from data acquisition (custom or Mapillary) to GIS-ready vector layer export.",
+    "description": "An end-to-end GeoAI system for quantitative urban perception mapping across six psycho-social dimensions (Place Pulse 2.0). Combines OSM graph simplification and directed RPP route optimization (OR-Tools/SCIP) with 360° acquisition, seam-aware face/plate anonymization, perspective cropping, and CLIP filtering. Fine-tunes a multi-head DINOv2 (ViT-B/14) network with hybrid pairwise/TrueSkill loss, Optuna tuning, and Bradley–Terry calibration, paired with a desktop GUI and GIS-ready vector export.",
     "technologies": ["Python", "PyTorch", "DINOv2 (ViT)", "OpenAI CLIP", "PySide6", "GeoPandas", "OSMnx", "Shapely", "Optuna", "TrueSkill", "Poetry", "CI/CD", "MkDocs"],
     "repoUrl": "https://github.com/UrbanQuality-AI"
+  },
+  {
+    "id": "visionguard-agent",
+    "name": "VisionGuard Agent",
+    "icon": "visionguard-agent.webp",
+    "preview": "visionguard-agent",
+    "description": "An autonomous tool-calling agent for image-dataset curation and local privacy anonymization. Performs local face and license-plate blurring (YOLO/ALPR with seam-aware 360° tiling and wrap-around boxes), yaw calibration and diagonal rectilinear crops for equirectangular panoramas, zero-shot CLIP prefiltering, and cost-capped Gemini VLM audits on borderline frames. Exports JSON/CSV manifests with a shared session ledger via CLI or a Chainlit chat UI.",
+    "technologies": ["Python", "PyTorch", "YOLO", "OpenAI CLIP", "PydanticAI", "Gemini", "Chainlit", "CI/CD"],
+    "repoUrl": "https://github.com/Antek-N/visionguard-agent"
   },
   {
     "id": "mapories",
